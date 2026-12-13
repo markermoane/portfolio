@@ -1,0 +1,12 @@
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="grid" width="79" height="52" patternUnits="userSpaceOnUse" patternTransform="rotate(-27)">
+<rect width="79" height="52" fill="#e1e9fa"/><rect width="74" height="47" fill="#d2dff7" rx="4" x="2" y="2"/><path d="M56 0v52" stroke="white" stroke-width="2"/>
+</pattern></defs>
+<rect width="640" height="300" fill="url(#grid)"/>
+<path d="M-20 133Q120 9 170 130T330 238T504 211T675 61" stroke="#90c0ff" stroke-width="46" fill="none"/>
+<g fill="none" stroke="white"><path d="M130 -20 238 204 453 94 565 310M20 242 650 -73M493 -10 315 321" stroke-width="10"/>
+<path d="M-19 34 Q300 200 695 189M0 279 630 -38" stroke-width="6"/></g>
+<path d="M0 252 185 157 235 207 332 156" stroke="#2463ff" stroke-width="4" stroke-dasharray="7 4" fill="none"/>
+<circle cx="332" cy="156" r="31" fill="#2867ff" opacity=".16"/>
+<circle cx="332" cy="156" r="11" fill="#155cff" stroke="white" stroke-width="4"/>
+</svg>

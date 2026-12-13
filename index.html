@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфолио веб-разработчика — три проекта</title>
+<style>
+@font-face{font-family:Manrope;src:url(site-1-stroy/assets/manrope-500.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:Manrope;src:url(site-1-stroy/assets/manrope-700.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f3;color:#202526;font:500 16px/1.6 Manrope,Arial,sans-serif}
+main{width:min(90%,1300px);margin:0 auto;padding:clamp(34px,6vw,104px) 0}
+header,div{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #d5dad6;padding-bottom:20px;font-size:14px}
+header span:first-child{display:flex;gap:12px;align-items:center;font-weight:700}
+header span:first-child:before{content:'';width:10px;height:10px;background:#179458;border-radius:50%}
+h1,h2,p{margin:0}
+h1{font-size:clamp(40px,6vw,92px);line-height:1.04;letter-spacing:-.06em;margin:52px 0}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+a{display:flex;flex-direction:column;gap:18px;color:inherit;text-decoration:none;border:1px solid #e8e9e4;background:white;padding:12px 12px 22px;border-radius:24px;transition:transform .3s,box-shadow .3s}
+a:hover{transform:translateY(-5px);box-shadow:0 12px 32px #1e34240e}
+img{display:block;width:100%;aspect-ratio:1.45;object-fit:cover;border-radius:15px;background:#eaf1ff}
+a:last-child img{object-fit:contain}
+div,h2,p{margin-inline:12px}
+div{font-size:13px;font-weight:700;color:#69726e}
+h2{font-size:clamp(23px,2.1vw,36px);letter-spacing:-.045em;line-height:1.12}
+p{font-size:15px;color:#58635f;margin-top:-6px}
+svg{height:24px;width:24px;stroke:currentColor;fill:none;stroke-width:1.7}
+footer{margin-top:42px;font-size:13px;color:#626964}
+@media(max-width:850px){section{grid-template-columns:1fr}main{max-width:560px}h1{margin:34px 0}header{font-size:12px;gap:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Веб-разработка</span><span>Портфолио / 2026</span></header>
+<h1>Избранные проекты</h1>
+<section>
+<a href="site-1-stroy/index.html"><img src="site-1-stroy/assets/4.webp" alt=""><div>01 / Лендинг <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></div><h2>СтройДом Про</h2><p>Выберите дом и рассчитайте стоимость строительства с учётом отделки.</p></a>
+<a href="site-2-shop/index.html"><img src="site-2-shop/assets/22.webp" alt=""><div>02 / Интернет-магазин <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></div><h2>УютМаркет</h2><p>Найдите товары для дома, соберите корзину и оформите пробный заказ.</p></a>
+<a href="site-3-corp/index.html"><img src="site-3-corp/assets/hub.svg" alt=""><div>03 / Корпоративный сайт <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></div><h2>Вектор Логистик</h2><p>Сравните решения для четырёх отраслей и откройте форму консультации.</p></a>
+</section>
+<footer>Все три сайта работают в деморежиме. Заявки и платежи не отправляются.</footer>
+</main>
+</body>
+</html>
